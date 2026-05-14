@@ -1,0 +1,198 @@
+.footer {
+  background: linear-gradient(180deg, #000 0%, #050200 100%);
+  position: relative;
+  overflow: hidden;
+  padding-top: 5rem;
+}
+
+.footer-glow {
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 200px;
+  background: radial-gradient(ellipse, rgba(201,135,42,0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201,135,42,0.3), transparent);
+}
+
+.footer-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.8rem;
+}
+
+.footer-brand-name {
+  font-family: 'Cinzel', serif;
+  font-size: 1.1rem;
+  color: #f0c060;
+}
+
+.footer-tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.9rem;
+  color: rgba(245,230,200,0.45);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.footer-social {
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(201,135,42,0.25);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(245,230,200,0.5);
+  font-family: 'Cinzel', serif;
+  font-size: 0.7rem;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.footer-social:hover {
+  border-color: #c9872a;
+  color: #f0c060;
+  background: rgba(201,135,42,0.08);
+}
+
+.footer-col-title {
+  font-family: 'Cinzel', serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: #c9872a;
+  margin-bottom: 1.2rem;
+}
+
+.footer-links-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-link {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.95rem;
+  color: rgba(245,230,200,0.5);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-link:hover { color: #f0c060; }
+
+.newsletter-desc {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.88rem;
+  color: rgba(245,230,200,0.45);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 0;
+  border: 1px solid rgba(201,135,42,0.25);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.newsletter-form input {
+  flex: 1;
+  background: rgba(255,255,255,0.03);
+  border: none;
+  outline: none;
+  padding: 0.7rem 1rem;
+  color: #f5e6c8;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.9rem;
+}
+
+.newsletter-form input::placeholder { color: rgba(245,230,200,0.2); }
+
+.newsletter-form button {
+  background: rgba(201,135,42,0.2);
+  border: none;
+  border-left: 1px solid rgba(201,135,42,0.25);
+  padding: 0.7rem 1rem;
+  color: #f0c060;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter-form button:hover { background: rgba(201,135,42,0.35); }
+
+.footer-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201,135,42,0.2), transparent);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0 2rem;
+}
+
+.footer-copy {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.85rem;
+  color: rgba(245,230,200,0.3);
+}
+
+.footer-anniversary-badge {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.badge-num {
+  font-family: 'Cinzel', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #c9872a;
+  line-height: 1;
+}
+
+.badge-text {
+  font-family: 'Cinzel', serif;
+  font-size: 0.55rem;
+  letter-spacing: 0.2em;
+  color: rgba(201,135,42,0.6);
+}
+
+@media (max-width: 900px) {
+  .footer-top { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .footer-top { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+}
